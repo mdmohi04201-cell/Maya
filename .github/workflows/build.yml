@@ -1,5 +1,7 @@
 name: Build Maya APK
-on: [push, workflow_dispatch]
+on:
+  push:
+  workflow_dispatch:
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -7,9 +9,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: subosito/flutter-action@v2
         with:
-          channel: 'stable'
+          channel: 'master'
       - run: cd maya_app && flutter pub get && flutter build apk --release
       - uses: actions/upload-artifact@v4
         with:
           name: Maya-App-APK
           path: maya_app/build/app/outputs/flutter-apk/app-release.apk
+M'retsamm'retsamm'retsam
