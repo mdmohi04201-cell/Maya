@@ -15,4 +15,3 @@ jobs:
         with:
           name: Maya-App-APK
           path: maya_app/build/app/outputs/flutter-apk/app-release.apk
-M'retsamm'retsamm'retsam
